@@ -1,0 +1,66 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 30px;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+#board {
+    display: inline-block;
+}
+
+.row {
+    display: flex;
+}
+
+.cell {
+    width: 55px;
+    height: 55px;
+    border: 2px solid #ccc;
+    margin: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    user-select: none;
+    background: #eee;
+    transition: background 0.2s;
+}
+
+.cell.yellow {
+    background: #c9b458;
+    color: white;
+}
+
+.cell.green {
+    background: #6aaa64;
+    color: white;
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 5px;
+    border-radius: 6px;
+}
+
+.red {
+    background: #d9534f;
+    color: white;
+}
+
+.yellow {
+    background: #f0ad4e;
+    color: white;
+}
